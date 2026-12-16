@@ -51,7 +51,7 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font
 @media(max-width:760px){.hago ul,.jun{grid-template-columns:minmax(0,1fr)}}
 nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-height:1.25;font-size:17px}nav .me small{display:block;font-size:14px;font-weight:400;color:var(--mut)}nav .me img{width:40px;height:48px;object-fit:cover}nav.ini .me img{display:none}@media(max-width:1130px){nav .me{display:none}nav a{line-height:54px}}
 </style>
-<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Datos, ciudad y territorio</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#herramientas">Herramientas</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Trayectoria</a></div></nav>
+<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Datos, ciudad y territorio</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#herramientas">Herramientas</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Sobre mí</a></div></nav>
 
 <main>
 <section data-v="inicio">
@@ -61,7 +61,7 @@ nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-hei
 <p class="rol">Politólogo, analista de datos y profesor en la Universidad Iberoamericana</p>
 <ul id="hago" aria-label="Servicios"></ul>
 <p id="esc"></p>
-<h2 class="est">Estudios</h2><ul id="est"></ul><p class="n">Arriba, la Zona Metropolitana del Valle de México. Cada bloque es un AGEB; entre más alto y más rojo, más habitantes por hectárea. En azul, ríos de la cuenca. Datos del Censo 2010, INEGI. Elaboración propia.</p>
+<p class="n">Arriba, la Zona Metropolitana del Valle de México. Cada bloque es un AGEB; entre más alto y más rojo, más habitantes por hectárea. En azul, ríos de la cuenca. Datos del Censo 2010, INEGI. Elaboración propia.</p>
 </div>
 <div class="izq"><h2>Perfiles</h2><ul id="perf"></ul><h2>Herramientas</h2><p id="herr"></p></div>
 <div class="der"><h2>Publicaciones recientes</h2><ul id="rec"></ul><p><a href="#investigacion">Ver toda la investigación</a></p></div></div></div>
@@ -159,8 +159,8 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 
 <section data-v="paquetes" hidden><div class="w pg"><h2>Paquetes de R</h2><p style="margin-top:10px">Los estoy preparando para que otras personas puedan usar datos públicos sin empezar de cero. Todavía no se pueden instalar.</p><div id="pk"></div></div></section>
 
-<section data-v="trayectoria" hidden><div class="w pg"><h2>Trayectoria</h2>
-<div class="two"><h3>Experiencia</h3><ul class="tr" id="exp"></ul></div><div class="two"><h3>Formación</h3><ul class="tr" id="edu"></ul></div>
+<section data-v="trayectoria" hidden><div class="w pg"><h2>Sobre mí</h2>
+<div class="two"><h3>Formación</h3><ul class="tr" id="edu"></ul></div><div class="two"><h3>Experiencia</h3><ul class="tr" id="exp"></ul></div>
 <div class="two"><h3>Métodos</h3><ul class="tr" id="met"></ul></div></div></section>
 </main>
 
@@ -168,7 +168,7 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 .tk{background:var(--lago);color:#fff;margin-top:clamp(56px,7vw,90px);padding:26px 0 34px}.tk .w{display:flex;justify-content:space-between;align-items:center;gap:16px}.tk h2{font-size:21px}.tk button{min-height:44px;padding:0 14px;border:1px solid #8fb0b6;font-size:15px}
 #cin{display:flex;gap:18px;overflow-x:auto;padding:14px clamp(20px,3vw,40px) 8px;scrollbar-width:thin;scrollbar-color:#6b959d transparent}
 .card{flex:0 0 250px;background:#fff;color:var(--ink);text-decoration:none;display:flex;flex-direction:column}.card .im{height:166px;overflow:hidden;background:#eef2f2 50%/cover;display:block}.card svg{width:100%;height:100%;display:block}.card b{margin:0 14px;padding:13px 0 9px;font:700 21px/1.1 Georgia,'Times New Roman',serif;text-align:center;border-bottom:3px double var(--ink)}.card .f{margin:0 14px;padding:5px 0;font-size:13px;color:var(--mut);text-align:center;border-bottom:1px solid var(--line)}.card span.t{padding:11px 14px 13px;font:700 18px/1.25 Georgia,'Times New Roman',serif;flex:1}.card .por{height:322px;overflow:hidden;display:block}.card .por img{width:100%}.card .por+.f{border-top:1px solid var(--line);border-bottom:0;margin:auto 0 0;padding:9px 14px;font-size:14px}.card:hover .t{text-decoration:underline}
-.tk.cla{background:var(--soft);color:var(--ink)}.tk.cla h2{font-size:clamp(26px,3vw,34px)}.tk.cla button{border-color:var(--lago)}.tk.cla #cin{scrollbar-color:#b9b4ad transparent}.tk.cla .card{border:1px solid var(--line)}.tk.cla+*{margin-top:0}nav.ini~footer{margin-top:clamp(56px,7vw,90px)}
+.tk.cla{margin-top:clamp(32px,4vw,48px);background:var(--soft);color:var(--ink)}.tk.cla h2{font-size:clamp(26px,3vw,34px)}.tk.cla button{border-color:var(--lago)}.tk.cla #cin{scrollbar-color:#b9b4ad transparent}.tk.cla .card{border:1px solid var(--line)}.tk.cla+*{margin-top:0}nav.ini~footer{margin-top:clamp(56px,7vw,90px)}
 footer{background:var(--lago);color:#fff;border-top:1px solid #3b6670;padding:18px 0}footer a{margin-right:26px;line-height:44px}footer a:hover{color:#fff}
 </style>
 <aside class="tk" aria-label="En medios"><div class="w"><h2>En medios</h2><button type="button" id="pausa" aria-pressed="false">Pausar</button></div><div id="cin" tabindex="0" aria-label="Columnas y notas"></div></aside>
@@ -310,7 +310,7 @@ put('pk',PK,p=>`<div class="gr" style="--c:var(--${p[0]})"><h2>${p[1]}</h2><div>
 put('zen',ZEN,(z,i)=>`<div class="gr" style="--c:var(--${z[0]})"><p class="n">${z[2]}</p><div><h3><a href="https://doi.org/${z[5]}" rel="noopener">${z[1]}</a></h3><p style="margin-top:8px">${z[3]}</p><dl class="zl"><div><dt>Programas</dt><dd>${z[4]}</dd></div><div><dt>DOI</dt><dd>${z[5]}</dd></div></dl><p class="cita" id="cita-${i}">${z[6].replaceAll('& ','&amp; ')}</p><button type="button" class="cp" data-i="${i}">Copiar cita</button></div></div>`);
 document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(ZEN[b.dataset.i][6]);b.textContent='Cita copiada'}catch{const g=getSelection();g.selectAllChildren($('cita-'+b.dataset.i));b.textContent='Cita seleccionada'}setTimeout(()=>b.textContent='Copiar cita',2500)}));
 const tr=e=>`<li><span class="n">${e[0]}</span><div><h3>${e[1]}</h3><p class="n">${e[2]}</p></div></li>`;
-put('est',EDU,e=>`<li><span class="n">${e[0]}</span><span><b>${e[1]}</b>. ${e[2]}</span></li>`);put('exp',EXP,tr);put('edu',EDU,tr);put('met',MET,tr);
+put('exp',EXP,tr);put('edu',EDU,tr);put('met',MET,tr);
 put('src',SRC,s=>`<li><a ${ext(s[1])}>${s[0]}</a><span class="n">${s[2]}</span></li>`);
 /* Publicaciones nuevas: se consultan en OpenAlex con el ORCID cada vez que alguien abre la página.
    Si un trabajo en proceso ya salió, se le pone la revista y el enlace; si no estaba en la lista, se agrega.
