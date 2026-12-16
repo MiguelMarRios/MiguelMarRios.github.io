@@ -33,7 +33,7 @@ nav{border-top:5px solid var(--rojo);background:#fff;border-bottom:1px solid var
 nav .w{display:flex;align-items:center;gap:0 26px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;line-height:54px;font-size:16px;box-shadow:inset 0 0 0 var(--rojo)}nav a[aria-current]{font-weight:600;box-shadow:inset 0 -4px 0 var(--rojo)}
 nav .me{margin-right:auto;font-weight:600}@media(max-width:980px){nav .me{display:none}}
-.lake{height:clamp(260px,54vh,560px);background:#1d4a55 url(img/zmvm-3d.jpg) 52% 62%/cover}
+.lake{height:clamp(104px,20vh,190px);background:#1d4a55 url(img/zmvm-3d.jpg) 50% 47%/cover}
 .top{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px 48px}
 .top img{width:250px;aspect-ratio:5/6;object-fit:cover;margin-top:-110px;border:6px solid #fff}
 h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font-size:19px;margin-top:16px}.top .n{font-size:15px;margin-top:18px}.top .rol{font-size:21px;font-weight:600;line-height:1.35;color:var(--lago);margin-top:12px}.est{font-size:19px;margin-top:28px}#est{margin-top:8px}#est li{display:grid;grid-template-columns:125px minmax(0,1fr);gap:0 20px;padding:9px 0;border-top:1px solid var(--line);line-height:1.45}#est b{font-weight:600}#est .n{margin:0;line-height:1.6}@media(max-width:520px){#est li{grid-template-columns:minmax(0,1fr)}}
@@ -56,15 +56,14 @@ nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-hei
 <main>
 <section data-v="inicio">
 <div class="lake" role="img" aria-label="Mapa en 3D de la Zona Metropolitana del Valle de México: cada bloque es un AGEB y su altura es la densidad de población; alrededor, ríos de la cuenca"></div>
-<div class="w"><div class="top"><img src="img/miguel.jpg" alt="Miguel Ángel Martínez Ríos" width="757" height="900">
-<div class="pre"><h1>Miguel Ángel Martínez Ríos</h1>
-<p class="rol">Politólogo, analista de datos y profesor en la Universidad Iberoamericana</p>
+<div class="w"><div class="cab"><img src="img/miguel.jpg" alt="Miguel Ángel Martínez Ríos" width="757" height="900"><div><h1>Miguel Ángel Martínez Ríos</h1><p class="rol">Politólogo, analista de datos y profesor en la Universidad Iberoamericana</p></div></div></div>
+<div id="aqui"></div>
+<div class="w"><div class="top"><div class="pre">
 <ul id="hago" aria-label="Servicios"></ul>
 <p class="n">Arriba, la Zona Metropolitana del Valle de México. Cada bloque es un AGEB; entre más alto y más rojo, más habitantes por hectárea. En azul, ríos de la cuenca. Datos del Censo 2010, INEGI. Elaboración propia.</p>
 </div>
 <div class="izq"><h2>Contacto y perfiles</h2><ul id="perf"></ul><h2>Herramientas</h2><p id="herr"></p></div>
 <div class="der"><h2>Publicaciones recientes</h2><ul id="rec"></ul><p><a href="#investigacion">Ver toda la investigación</a></p></div></div></div>
-<div id="aqui"></div>
 
 <div class="w"><div class="jun"><div><h2 class="h">Trabajemos juntos</h2><p>Si tienes una base de datos y no sabes por dónde empezar, o un revisor te pidió un modelo que nunca has hecho, escríbeme y lo vemos.</p></div>
 <div><ul id="serv"></ul><p id="jc"></p></div><img src="img/angel.jpg" alt="Paseo de la Reforma y el Ángel de la Independencia vistos desde lo alto" width="404" height="550" loading="lazy"></div>
@@ -167,7 +166,12 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 .tk{background:var(--lago);color:#fff;margin-top:clamp(56px,7vw,90px);padding:26px 0 34px}.tk .w{display:flex;justify-content:space-between;align-items:center;gap:16px}.tk h2{font-size:21px}.tk button{min-height:44px;padding:0 14px;border:1px solid #8fb0b6;font-size:15px}
 #cin{display:flex;gap:18px;overflow-x:auto;padding:14px clamp(20px,3vw,40px) 8px;scrollbar-width:thin;scrollbar-color:#6b959d transparent}
 .card{flex:0 0 250px;background:#fff;color:var(--ink);text-decoration:none;display:flex;flex-direction:column}.card .im{height:166px;overflow:hidden;background:#eef2f2 50%/cover;display:block}.card svg{width:100%;height:100%;display:block}.card b{margin:0 14px;padding:13px 0 9px;font:700 21px/1.1 Georgia,'Times New Roman',serif;text-align:center;border-bottom:3px double var(--ink)}.card .f{margin:0 14px;padding:5px 0;font-size:13px;color:var(--mut);text-align:center;border-bottom:1px solid var(--line)}.card span.t{padding:11px 14px 13px;font:700 18px/1.25 Georgia,'Times New Roman',serif;flex:1}.card .por{height:322px;overflow:hidden;display:block}.card .por img{width:100%}.card .por+.f{border-top:1px solid var(--line);border-bottom:0;margin:auto 0 0;padding:9px 14px;font-size:14px}.card:hover .t{text-decoration:underline}
-.tk.cla{margin-top:clamp(32px,4vw,48px);background:var(--soft);color:var(--ink)}.tk.cla h2{font-size:clamp(26px,3vw,34px)}.tk.cla button{border-color:var(--lago)}.tk.cla #cin{scrollbar-color:#b9b4ad transparent}.tk.cla .card{border:1px solid var(--line)}.tk.cla+*{margin-top:0}nav.ini~footer{margin-top:clamp(56px,7vw,90px)}
+.tk.cla{margin-top:clamp(32px,4vw,48px);background:var(--soft);color:var(--ink)}.tk.cla button{border-color:var(--lago)}.tk.cla #cin{scrollbar-color:#b9b4ad transparent}.tk.cla .card{border:1px solid var(--line)}.tk.cla+*{margin-top:0}nav.ini~footer{margin-top:clamp(56px,7vw,90px)}
+.cab{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 28px;align-items:start}.cab img{width:150px;aspect-ratio:5/6;object-fit:cover;margin-top:-64px;border:5px solid #fff;position:relative}.cab h1{margin-top:20px;font-size:clamp(27px,3.6vw,46px)}.cab .rol{font-size:clamp(16px,1.6vw,20px);font-weight:600;line-height:1.35;color:var(--lago);margin-top:6px;max-width:none}
+.top{margin-top:clamp(36px,4vw,56px);grid-template-areas:"i t" "i d";grid-template-rows:auto 1fr}.w .izq>h2:first-child,.w .der>h2:first-child{margin-top:0}.top #hago{margin-top:0}
+@media(min-width:1240px){.w .top{grid-template-areas:"i t d";grid-template-rows:auto}.w .der{margin-top:0}}
+@media(max-width:700px){.w .top{grid-template-areas:"t" "i" "d"}.cab{grid-template-columns:92px minmax(0,1fr);gap:0 16px}.cab img{width:92px;margin-top:-34px;border-width:4px}.cab h1{margin-top:12px}}
+.w .tk.cla,.tk.cla{margin-top:18px;padding:14px 0 18px}.tk.cla h2{font-size:22px}.tk.cla button{min-height:36px}.tk.cla #cin{padding-top:10px;gap:14px}.tk.cla .card{flex-basis:214px}.tk.cla .card .por{height:262px}.tk.cla .card .im{height:130px}.tk.cla .card b{font-size:18px;padding:10px 0 7px}.tk.cla .card span.t{font-size:16px;padding:9px 13px 11px}.tk.cla .card .por+.f{padding:7px 12px;font-size:13px}
 footer{background:var(--lago);color:#fff;border-top:1px solid #3b6670;padding:18px 0}footer .w{display:flex;flex-wrap:wrap;gap:0 26px}footer a{line-height:44px}footer a:hover{color:#fff}
 </style>
 <aside class="tk" aria-label="En medios"><div class="w"><h2>En medios</h2><button type="button" id="pausa" aria-pressed="false">Pausar</button></div><div id="cin" tabindex="0" aria-label="Columnas y notas"></div></aside>
