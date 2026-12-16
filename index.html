@@ -30,7 +30,7 @@ nav{border-top:5px solid var(--rojo);background:#fff;border-bottom:1px solid var
 nav .w{display:flex;align-items:center;gap:0 26px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;line-height:54px;font-size:16px;box-shadow:inset 0 0 0 var(--rojo)}nav a[aria-current]{font-weight:600;box-shadow:inset 0 -4px 0 var(--rojo)}
 nav .me{margin-right:auto;font-weight:600}@media(max-width:980px){nav .me{display:none}}
-.lake{height:clamp(260px,54vh,560px);background:#5f7184 url(img/lancha.jpg) 60% 56%/cover}
+.lake{height:clamp(260px,54vh,560px);background:#1d4a55 url(img/zmvm-3d.jpg) 52% 62%/cover}
 .top{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px 48px}
 .top img{width:250px;aspect-ratio:5/6;object-fit:cover;margin-top:-110px;border:6px solid #fff}
 h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font-size:19px;margin-top:16px}.top .n{font-size:15px;margin-top:18px}.top .rol{font-size:21px;font-weight:600;line-height:1.35;color:var(--lago);margin-top:12px}.est{font-size:19px;margin-top:28px}#est{margin-top:8px}#est li{display:grid;grid-template-columns:125px minmax(0,1fr);gap:0 20px;padding:9px 0;border-top:1px solid var(--line);line-height:1.45}#est b{font-weight:600}#est .n{margin:0;line-height:1.6}@media(max-width:520px){#est li{grid-template-columns:minmax(0,1fr)}}
@@ -41,28 +41,29 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font
 @media(min-width:1240px){.top{grid-template-columns:250px minmax(0,1fr) 310px;grid-template-areas:"f t d" "i t d";grid-template-rows:auto 1fr}.der{margin-top:42px}h1{font-size:50px}.hago ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:46px 56px!important}#inv .gr>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}}
 @media(max-width:700px){.top{grid-template-areas:"f" "t" "d" "i"}}
 .jun img{width:100%;max-height:420px;object-fit:cover;object-position:50% 85%}@media(min-width:1000px){.w .jun{grid-template-columns:minmax(0,4fr) minmax(0,6fr) 320px;align-items:start}}@media(min-width:761px) and (max-width:999px){.jun img{grid-column:1/-1}}.tarde{height:clamp(200px,36vw,480px);background:#4a3a36 url(img/atardecer.jpg) 50% 82%/cover;margin-top:clamp(48px,6vw,76px)}
+#hago{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px;margin:28px 0 8px}#hago .ico{color:var(--lago);margin-bottom:10px}#hago h2{font-size:18px;line-height:1.3}#hago a{display:inline-block;margin-top:4px;font-size:16px;line-height:30px}@media(max-width:520px){#hago{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
 .ico{display:block;width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}.li .ico{color:var(--c)}
 .h{font-size:clamp(26px,3vw,34px)}.hago{background:var(--lago);color:#fff;padding:clamp(36px,5vw,60px) 0}.hago ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 56px;margin-top:28px}.hago h3{font-size:24px;line-height:1.2}.hago p{margin-top:8px}.hago .n{color:#c9dadd;font-size:16px}.hago a{color:#fff}
 .jun{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;margin-top:clamp(44px,6vw,72px)}.jun>div>p{margin-top:12px}#serv li{padding:11px 0;border-top:1px solid var(--line)}#jc a{display:inline-block;background:var(--rojo);color:#fff;text-decoration:none;padding:11px 20px;font-weight:600;margin-top:8px}#jc a:hover{background:var(--lago)}#jc .lib,#jc .lib:hover{background:none;color:var(--ink);padding:10px 0;font-weight:400;text-decoration:underline;text-decoration-color:var(--rojo);margin-top:4px}
 @media(max-width:760px){.hago ul,.jun{grid-template-columns:minmax(0,1fr)}}
 nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-height:1.25;font-size:17px}nav .me small{display:block;font-size:14px;font-weight:400;color:var(--mut)}nav .me img{width:40px;height:48px;object-fit:cover}nav.ini .me img{display:none}@media(max-width:1130px){nav .me{display:none}nav a{line-height:54px}}
 </style>
-<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Agua, ciudad y datos</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#herramientas">Herramientas</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Trayectoria</a></div></nav>
+<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Datos, ciudad y territorio</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#herramientas">Herramientas</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Trayectoria</a></div></nav>
 
 <main>
 <section data-v="inicio">
-<div class="lake" role="img" aria-label="Vista desde una lancha verde en aguas tranquilas, con tules en las orillas y cerros al fondo"></div>
+<div class="lake" role="img" aria-label="Mapa en 3D de la Zona Metropolitana del Valle de México: cada bloque es un AGEB y su altura es la densidad de población; alrededor, ríos de la cuenca"></div>
 <div class="w"><div class="top"><img src="img/miguel.jpg" alt="Miguel Ángel Martínez Ríos" width="757" height="900">
 <div class="pre"><h1>Miguel Ángel Martínez Ríos</h1>
 <p class="rol">Politólogo, analista de datos y profesor en la Universidad Iberoamericana</p>
-<p>Tener tubería no es lo mismo que tener agua. En mi trabajo busco esas distancias entre lo que dice la cifra y lo que pasa en las casas, en la calle y en el territorio, y las mido.</p>
-<p>Soy analista en el EQUIDE, el instituto de la Ibero que estudia el desarrollo con equidad. Uso econometría, machine learning y análisis espacial para entender un problema, ver dónde pega más y anticipar a quién le puede tocar. La idea es que las decisiones se tomen con evidencia.</p>
+<ul id="hago" aria-label="Servicios"></ul>
 <p id="esc"></p>
-<h2 class="est">Estudios</h2><ul id="est"></ul>
+<h2 class="est">Estudios</h2><ul id="est"></ul><p class="n">Arriba, la Zona Metropolitana del Valle de México. Cada bloque es un AGEB; entre más alto y más rojo, más habitantes por hectárea. En azul, ríos de la cuenca. Datos del Censo 2010, INEGI. Elaboración propia.</p>
 </div>
 <div class="izq"><h2>Perfiles</h2><ul id="perf"></ul><h2>Herramientas</h2><p id="herr"></p></div>
 <div class="der"><h2>Publicaciones recientes</h2><ul id="rec"></ul><p><a href="#investigacion">Ver toda la investigación</a></p></div></div></div>
-<div class="hago gap"><div class="w"><h2 class="h">Cómo trabajo con los datos</h2><ul id="hago"></ul></div></div>
+<div id="aqui"></div>
+
 <div class="w"><div class="jun"><div><h2 class="h">Trabajemos juntos</h2><p>Si tienes una base de datos y no sabes por dónde empezar, o un revisor te pidió un modelo que nunca has hecho, escríbeme y lo vemos.</p></div>
 <div><ul id="serv"></ul><p id="jc"></p></div><img src="img/angel.jpg" alt="Paseo de la Reforma y el Ángel de la Independencia vistos desde lo alto" width="404" height="550" loading="lazy"></div>
 </div><div class="tarde" role="img" aria-label="Atardecer sobre los edificios y los árboles de la Ciudad de México"></div><div class="w"><h2 class="h" style="margin-top:clamp(36px,5vw,60px)">Temas que investigo</h2><div class="li" id="lin" style="margin-top:22px"></div></div>
@@ -164,6 +165,7 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 .tk{background:var(--lago);color:#fff;margin-top:clamp(56px,7vw,90px);padding:26px 0 34px}.tk .w{display:flex;justify-content:space-between;align-items:center;gap:16px}.tk h2{font-size:21px}.tk button{min-height:44px;padding:0 14px;border:1px solid #8fb0b6;font-size:15px}
 #cin{display:flex;gap:18px;overflow-x:auto;padding:14px clamp(20px,3vw,40px) 8px;scrollbar-width:thin;scrollbar-color:#6b959d transparent}
 .card{flex:0 0 250px;background:#fff;color:var(--ink);text-decoration:none;display:flex;flex-direction:column}.card .im{height:166px;overflow:hidden;background:#eef2f2 50%/cover;display:block}.card svg{width:100%;height:100%;display:block}.card b{margin:0 14px;padding:13px 0 9px;font:700 21px/1.1 Georgia,'Times New Roman',serif;text-align:center;border-bottom:3px double var(--ink)}.card .f{margin:0 14px;padding:5px 0;font-size:13px;color:var(--mut);text-align:center;border-bottom:1px solid var(--line)}.card span.t{padding:11px 14px 13px;font:700 18px/1.25 Georgia,'Times New Roman',serif;flex:1}.card .por{height:322px;overflow:hidden;display:block}.card .por img{width:100%}.card .por+.f{border-top:1px solid var(--line);border-bottom:0;margin:auto 0 0;padding:9px 14px;font-size:14px}.card:hover .t{text-decoration:underline}
+.tk.cla{background:var(--soft);color:var(--ink)}.tk.cla h2{font-size:clamp(26px,3vw,34px)}.tk.cla button{border-color:var(--lago)}.tk.cla #cin{scrollbar-color:#b9b4ad transparent}.tk.cla .card{border:1px solid var(--line)}.tk.cla+*{margin-top:0}nav.ini~footer{margin-top:clamp(56px,7vw,90px)}
 footer{background:var(--lago);color:#fff;border-top:1px solid #3b6670;padding:18px 0}footer a{margin-right:26px;line-height:44px}footer a:hover{color:#fff}
 </style>
 <aside class="tk" aria-label="En medios"><div class="w"><h2>En medios</h2><button type="button" id="pausa" aria-pressed="false">Pausar</button></div><div id="cin" tabindex="0" aria-label="Columnas y notas"></div></aside>
@@ -178,13 +180,13 @@ const CONTACTO={ // lo que quede vacío no aparece
   ORCID:'https://orcid.org/0000-0002-6101-4663',
   EQUIDE:'https://equide.org/mtro-miguel-angel-martinez-rios/'
 };
-const HAGO=[ // ícono, capacidad, qué incluye, texto del enlace, enlace
- ['modelo','Econometría y modelos estadísticos','Me interesa el porqué. Trabajo con ecuaciones estructurales, modelos multinivel, logísticos y clases latentes, según lo que pida la pregunta y lo que aguanten los datos.','Ver el modelo de gobernanza del agua en la Ciudad de México','https://doi.org/10.5281/zenodo.24347118'],
- ['red','Machine learning y predicción','A veces lo urgente es saber quién está en riesgo antes de que pase algo. Ahí uso árboles de decisión, random forest, XGBoost, redes neuronales y k‑means.','Ver el estudio de gentrificación y agua, con árbol de decisión','#investigacion'],
- ['vecinos','Econometría espacial','Lo que pasa en un municipio también depende de sus vecinos. Lo estimo con modelos SLX y SDEM, y con GWR y GeoSEM veo en qué lugares cambia la relación.','Ver el GeoSEM por municipio','https://doi.org/10.5281/zenodo.23510299'],
- ['mapa','Análisis geográfico y mapas','Un promedio nacional esconde mucho. Con interpolación, densidad kernel y cartografía en R, QGIS y ArcGIS Pro busco dónde se concentra el problema.','Ver los mapas de ruido del Estado de México','https://doi.org/10.1007/s11524-026-01176-x'],
- ['base','Grandes bases de datos','Cruzo encuestas, censos y registros administrativos. Trabajo con diseños muestrales complejos, recalibro factores de expansión y hago estimaciones en áreas pequeñas.','Ver el estudio con 24,096 observaciones de la ENSU','https://ru.iiec.unam.mx/7885/'],
- ['decide','Evidencia para decidir','Un buen modelo sirve de poco si nadie lo entiende. Por eso entrego tableros en Power BI, informes y mapas que se puedan usar, y también lo explico en medios.','Ver mi trabajo en medios','#medios']
+const HAGO=[ // ícono, servicio, texto del enlace, enlace
+ ['modelo','Econometría y modelos estadísticos','Ver modelo','https://doi.org/10.5281/zenodo.24347118'],
+ ['red','Machine learning y predicción','Ver estudio','#investigacion'],
+ ['vecinos','Econometría espacial','Ver GeoSEM','https://doi.org/10.5281/zenodo.23510299'],
+ ['mapa','Análisis geográfico y mapas','Ver mapas de ruido','https://doi.org/10.1007/s11524-026-01176-x'],
+ ['base','Grandes bases de datos y muestras complejas','Ver estudio','https://ru.iiec.unam.mx/7885/'],
+ ['decide','Evidencia para decidir','Ver en medios','#medios']
 ];
 const ICO={ // dibujos de 48 x 48
  agua:'<path d="M24 5c7 9 12 15 12 22a12 12 0 0 1-24 0c0-7 5-13 12-22z"/><path d="M18 28a6 6 0 0 0 6 6"/><path d="M5 44c4-3 7-3 10 0s6 3 9 0 6-3 9 0 6 3 10 0"/>',
@@ -290,7 +292,7 @@ const ST=[["Aguascalientes",0,"M479.7 413.3L478.1 415.6L472.8 418.9L471.7 422.5L
 const $=i=>document.getElementById(i),put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 const ext=u=>u.startsWith('#')?`href="${u}"`:`href="${u}" rel="noopener"`;
 put('rec',REC,x=>`<li><h3><a ${ext(x[2])}>${x[0]}</a></h3><p class="n">${x[1]}</p></li>`);$('herr').textContent=HERR;put('perf',Object.entries(CONTACTO).filter(c=>c[1]&&c[0]!=='Correo'),c=>`<li><a ${ext(c[1])}>${c[0]}</a></li>`);
-const ico=k=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[k]}</svg>`;put('hago',HAGO,x=>`<li>${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><p class="n"><a ${ext(x[4])}>${x[3]}</a></p></li>`);put('serv',SERV,x=>`<li>${x}</li>`);if(CONTACTO.Correo)$('jc').innerHTML=`<a href="${CONTACTO.Correo}">Cuéntame tu proyecto</a><br><a href="#herramientas" class="lib">O prueba mis herramientas gratuitas</a>`;
+const ico=k=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[k]}</svg>`;put('hago',HAGO,x=>`<li>${ico(x[0])}<h2>${x[1]}</h2><a ${ext(x[3])} aria-label="${x[2]}: ${x[1]}">${x[2]}</a></li>`);put('serv',SERV,x=>`<li>${x}</li>`);if(CONTACTO.Correo)$('jc').innerHTML=`<a href="${CONTACTO.Correo}">Cuéntame tu proyecto</a><br><a href="#herramientas" class="lib">O prueba mis herramientas gratuitas</a>`;
 put('lin',LIN,l=>`<a href="#investigacion" style="--c:var(--${l[0]})">${ico(l[0])}<h2>${l[1]}</h2><p>${l[2]}</p></a>`);
 const TODO=[...COLS.map(c=>[c[0],c[1],c[2],c[3],c[5]]),...FOROS.map(f=>[f[0],'Video: '+f[1],f[2],f[3],f[5]]),...NEWS.map(n=>[n[1],n[2],n[3],n[4],n[6]])];
 const notas=k=>{const a=k?TODO.filter(t=>(t[4]||'').split(' ').includes(k)):[];return a.length?`<details><summary>En medios: ${a.length} ${a.length>1?'publicaciones':'publicación'}</summary><ul>${a.map(t=>`<li><a ${ext(t[3])}>${t[1]}</a><span class="n">${t[2]}, ${t[0]}</span></li>`).join('')}</ul></details>`:''};
@@ -392,7 +394,7 @@ muestra();dif();pond();mapa();if(CONTACTO.Correo)$('hc').innerHTML=`<a href="${C
 }
 /* pestañas */
 const V=[...document.querySelectorAll('[data-v]')],N=[...document.querySelectorAll('nav a')];
-const ver=f=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';V.forEach(x=>x.hidden=x.dataset.v!==v);N.forEach(a=>{if(a.hash==='#'+v&&!a.classList.contains('me')){a.setAttribute('aria-current','page');a.parentNode.scrollLeft=a.offsetLeft-40}else a.removeAttribute('aria-current')});document.querySelector('nav').classList.toggle('ini',v==='inicio');if(f)scrollTo(0,0)};
+const ver=f=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';V.forEach(x=>x.hidden=x.dataset.v!==v);N.forEach(a=>{if(a.hash==='#'+v&&!a.classList.contains('me')){a.setAttribute('aria-current','page');a.parentNode.scrollLeft=a.offsetLeft-40}else a.removeAttribute('aria-current')});document.querySelector('nav').classList.toggle('ini',v==='inicio');{const t=document.querySelector('.tk'),i=v==='inicio';if(i!==t.classList.contains('cla')){t.classList.toggle('cla',i);i?$('aqui').append(t):document.querySelector('footer').before(t);pos=0}}if(f)scrollTo(0,0)};
 addEventListener('hashchange',()=>ver(1));ver();
 if(CONTACTO.Correo)$('esc').innerHTML=`<b>Escríbeme:</b> <a href="${CONTACTO.Correo}" style="overflow-wrap:anywhere">${CONTACTO.Correo.slice(7)}</a>`;
 $('foot').innerHTML=Object.entries(CONTACTO).filter(c=>c[1]).map(c=>`<a ${ext(c[1])}>${c[0]}</a>`).join('');
