@@ -30,7 +30,7 @@ nav{border-top:5px solid var(--rojo);background:#fff;border-bottom:1px solid var
 nav .w{display:flex;align-items:center;gap:0 26px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;line-height:54px;font-size:16px;box-shadow:inset 0 0 0 var(--rojo)}nav a[aria-current]{font-weight:600;box-shadow:inset 0 -4px 0 var(--rojo)}
 nav .me{margin-right:auto;font-weight:600}@media(max-width:980px){nav .me{display:none}}
-.lake{height:clamp(220px,46vh,460px);background:#8b98a0 url(img/lago-orilla.jpg) 50% 62%/cover}
+.lake{height:clamp(260px,54vh,560px);background:#5f7184 url(img/lancha.jpg) 60% 56%/cover}
 .top{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px 48px}
 .top img{width:250px;aspect-ratio:5/6;object-fit:cover;margin-top:-110px;border:6px solid #fff}
 h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font-size:19px;margin-top:16px}.top .n{font-size:15px;margin-top:18px}.top .rol{font-size:21px;font-weight:600;line-height:1.35;color:var(--lago);margin-top:12px}.est{font-size:19px;margin-top:28px}#est{margin-top:8px}#est li{display:grid;grid-template-columns:125px minmax(0,1fr);gap:0 20px;padding:9px 0;border-top:1px solid var(--line);line-height:1.45}#est b{font-weight:600}#est .n{margin:0;line-height:1.6}@media(max-width:520px){#est li{grid-template-columns:minmax(0,1fr)}}
@@ -40,17 +40,18 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-top:32px}.top p{font
 .top{grid-template-areas:"f t" "i t" "i d";grid-template-rows:auto 1fr auto;align-items:start}.top>img{grid-area:f}.pre{grid-area:t}.izq{grid-area:i}.der{grid-area:d}.izq h2,.der h2{font-size:19px}.izq h2+*{margin:6px 0 24px}.izq li{line-height:36px;border-top:1px solid var(--line)}.top .izq p,.top .der p{font-size:16px}.izq p{border-top:1px solid var(--line);padding-top:8px}.der li{border-top:1px solid var(--line);padding:13px 0}.der ul{margin-top:8px}.der h3{font-size:17px}.top .der .n{margin-top:4px;font-size:15px}
 @media(min-width:1240px){.top{grid-template-columns:250px minmax(0,1fr) 310px;grid-template-areas:"f t d" "i t d";grid-template-rows:auto 1fr}.der{margin-top:42px}h1{font-size:50px}.hago ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:46px 56px!important}#inv .gr>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}}
 @media(max-width:700px){.top{grid-template-areas:"f" "t" "d" "i"}}
+.jun img{width:100%;max-height:420px;object-fit:cover;object-position:50% 85%}@media(min-width:1000px){.w .jun{grid-template-columns:minmax(0,4fr) minmax(0,6fr) 320px;align-items:start}}@media(min-width:761px) and (max-width:999px){.jun img{grid-column:1/-1}}.tarde{height:clamp(200px,36vw,480px);background:#4a3a36 url(img/atardecer.jpg) 50% 82%/cover;margin-top:clamp(48px,6vw,76px)}
 .ico{display:block;width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}.li .ico{color:var(--c)}
 .h{font-size:clamp(26px,3vw,34px)}.hago{background:var(--lago);color:#fff;padding:clamp(36px,5vw,60px) 0}.hago ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 56px;margin-top:28px}.hago h3{font-size:24px;line-height:1.2}.hago p{margin-top:8px}.hago .n{color:#c9dadd;font-size:16px}.hago a{color:#fff}
-.jun{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;margin-top:clamp(44px,6vw,72px)}.jun>div>p{margin-top:12px}#serv li{padding:11px 0;border-top:1px solid var(--line)}#jc a{display:inline-block;background:var(--rojo);color:#fff;text-decoration:none;padding:11px 20px;font-weight:600;margin-top:8px}#jc a:hover{background:var(--lago)}
+.jun{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;margin-top:clamp(44px,6vw,72px)}.jun>div>p{margin-top:12px}#serv li{padding:11px 0;border-top:1px solid var(--line)}#jc a{display:inline-block;background:var(--rojo);color:#fff;text-decoration:none;padding:11px 20px;font-weight:600;margin-top:8px}#jc a:hover{background:var(--lago)}#jc .lib,#jc .lib:hover{background:none;color:var(--ink);padding:10px 0;font-weight:400;text-decoration:underline;text-decoration-color:var(--rojo);margin-top:4px}
 @media(max-width:760px){.hago ul,.jun{grid-template-columns:minmax(0,1fr)}}
-nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-height:1.25;font-size:17px}nav .me small{display:block;font-size:14px;font-weight:400;color:var(--mut)}nav .me img{width:40px;height:48px;object-fit:cover}nav.ini .me img{display:none}@media(max-width:980px){nav .me{display:none}nav a{line-height:54px}}
+nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-height:1.25;font-size:17px}nav .me small{display:block;font-size:14px;font-weight:400;color:var(--mut)}nav .me img{width:40px;height:48px;object-fit:cover}nav.ini .me img{display:none}@media(max-width:1130px){nav .me{display:none}nav a{line-height:54px}}
 </style>
-<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Agua, ciudad y datos</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Trayectoria</a></div></nav>
+<nav aria-label="Pestañas"><div class="w"><a class="me" href="#inicio"><img src="img/miguel.jpg" alt="" width="40" height="48"><span>Miguel Martínez Ríos<small>Agua, ciudad y datos</small></span></a><a href="#inicio">Inicio</a><a href="#investigacion">Investigación</a><a href="#mapas">Datos</a><a href="#zenodo">Zenodo</a><a href="#medios">Medios</a><a href="#herramientas">Herramientas</a><a href="#paquetes">Paquetes de R</a><a href="#trayectoria">Trayectoria</a></div></nav>
 
 <main>
 <section data-v="inicio">
-<div class="lake" role="img" aria-label="Orilla del lago Tláhuac-Xico, con tules, un camino de tierra y tubos de agua"></div>
+<div class="lake" role="img" aria-label="Vista desde una lancha verde en aguas tranquilas, con tules en las orillas y cerros al fondo"></div>
 <div class="w"><div class="top"><img src="img/miguel.jpg" alt="Miguel Ángel Martínez Ríos" width="757" height="900">
 <div class="pre"><h1>Miguel Ángel Martínez Ríos</h1>
 <p class="rol">Politólogo, analista de datos y profesor en la Universidad Iberoamericana</p>
@@ -58,13 +59,13 @@ nav a{line-height:68px}nav .me{display:flex;align-items:center;gap:12px;line-hei
 <p>Soy analista en el EQUIDE, el instituto de la Ibero que estudia el desarrollo con equidad. Uso econometría, machine learning y análisis espacial para entender un problema, ver dónde pega más y anticipar a quién le puede tocar. La idea es que las decisiones se tomen con evidencia.</p>
 <p id="esc"></p>
 <h2 class="est">Estudios</h2><ul id="est"></ul>
-<p class="n">En la foto de arriba, el lago Tláhuac-Xico, en el límite de la Ciudad de México y Valle de Chalco.</p></div>
+</div>
 <div class="izq"><h2>Perfiles</h2><ul id="perf"></ul><h2>Herramientas</h2><p id="herr"></p></div>
 <div class="der"><h2>Publicaciones recientes</h2><ul id="rec"></ul><p><a href="#investigacion">Ver toda la investigación</a></p></div></div></div>
 <div class="hago gap"><div class="w"><h2 class="h">Cómo trabajo con los datos</h2><ul id="hago"></ul></div></div>
 <div class="w"><div class="jun"><div><h2 class="h">Trabajemos juntos</h2><p>Si tienes una base de datos y no sabes por dónde empezar, o un revisor te pidió un modelo que nunca has hecho, escríbeme y lo vemos.</p></div>
-<div><ul id="serv"></ul><p id="jc"></p></div></div>
-<h2 class="gap h">Temas que investigo</h2><div class="li" id="lin" style="margin-top:22px"></div></div>
+<div><ul id="serv"></ul><p id="jc"></p></div><img src="img/angel.jpg" alt="Paseo de la Reforma y el Ángel de la Independencia vistos desde lo alto" width="404" height="550" loading="lazy"></div>
+</div><div class="tarde" role="img" aria-label="Atardecer sobre los edificios y los árboles de la Ciudad de México"></div><div class="w"><h2 class="h" style="margin-top:clamp(36px,5vw,60px)">Temas que investigo</h2><div class="li" id="lin" style="margin-top:22px"></div></div>
 </section>
 
 <style>
@@ -112,6 +113,45 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 
 <style>.cita{background:var(--soft);padding:14px 16px;margin-top:14px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}.cp{min-height:44px;margin-top:8px;padding:0 14px;border:1px solid var(--lago);font-size:15px}.zl{margin-top:12px;font-size:16px}.zl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:2px 16px;border-top:1px solid var(--line);padding:8px 0}.zl dt{font-weight:400;color:var(--mut)}.zl dd{font-weight:400;text-align:left}</style>
 <section data-v="zenodo" hidden><div class="w pg"><h2>Zenodo</h2><p style="margin-top:10px">El código y los datos para reproducir mis artículos. Cada depósito tiene su propio DOI y se puede citar.</p><div id="zen"></div><div id="zen2"></div></div></section>
+
+<style>
+.hx{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:22px 56px;border-top:5px solid var(--lago);padding-top:20px;margin-top:56px}.hx h3{font-size:25px;color:var(--lago)}.hx h3+p{margin-top:8px}@media(max-width:900px){.hx{grid-template-columns:minmax(0,1fr)}}
+.cam{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}@media(max-width:520px){.cam{grid-template-columns:minmax(0,1fr)}}.cam label{font-size:16px;line-height:1.35}.cam small{display:block;font-weight:400;color:var(--mut);font-size:14px}.cam input,.hx textarea{width:100%;min-height:46px;margin-top:6px;padding:8px 10px;border:1px solid var(--mut);background:#fff;color:var(--ink);font-family:inherit;font-weight:400;font-size:16px;line-height:1.4;border-radius:0}.hx textarea{height:190px;resize:vertical}.cam label{display:flex;flex-direction:column;justify-content:space-between}
+.res{background:var(--soft);padding:18px 20px;margin-top:20px}.res b.g{display:block;font-size:34px;line-height:1.15;color:var(--lago)}.res p{margin-top:8px}.res ul{margin-top:10px}.res li{border-top:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:16px}.res li span:last-child{font-weight:600;text-align:right}.avi{border-left:4px solid var(--rojo);padding-left:12px}
+.bt{min-height:44px;padding:0 16px;border:1px solid var(--lago);font-size:16px;margin:12px 8px 0 0}.bt:hover{background:var(--lago);color:#fff}#mlien svg{width:100%;height:auto;border:1px solid var(--line);margin-top:18px;display:block}
+</style>
+<section data-v="herramientas" hidden><div class="w pg"><h2>Herramientas</h2><p style="margin-top:10px">Son libres y gratuitas. Los cálculos se hacen en tu navegador: lo que pegues aquí no se envía ni se guarda en ningún lado.</p>
+
+<div class="hx"><div><h3>¿A cuántas personas tengo que encuestar?</h3><p>Calcula la muestra para estimar un porcentaje con el margen de error que necesitas.</p></div><div>
+<div class="cam" id="fm">
+<label>Margen de error, en puntos<input id="m-e" type="number" min="0.5" max="30" step="0.5" value="5"></label>
+<label>Nivel de confianza<select id="m-z"><option value="1.644854">90%</option><option value="1.959964" selected>95%</option><option value="2.575829">99%</option></select></label>
+<label><span>Porcentaje esperado<small>Si no lo sabes, deja 50: es el caso más exigente</small></span><input id="m-p" type="number" min="1" max="99" value="50"></label>
+<label><span>Tamaño de la población<small>Opcional. Sólo importa si es chica</small></span><input id="m-n" type="number" min="1" placeholder="Sin dato"></label>
+<label><span>Efecto de diseño<small>1 si sorteas de una lista; entre 1.5 y 2 si vas por manzanas, escuelas o colonias</small></span><input id="m-d" type="number" min="1" max="10" step="0.1" value="1"></label>
+<label><span>Tasa de respuesta, en %<small>De cada 100 personas, cuántas aceptarían contestar</small></span><input id="m-r" type="number" min="1" max="100" value="80"></label>
+<label><span>Grupos con resultados propios<small>Por ejemplo, 4 si quieres hablar de cada una de 4 regiones</small></span><input id="m-g" type="number" min="1" max="200" value="1"></label>
+</div><div class="res" id="m-o" aria-live="polite"></div></div></div>
+
+<div class="hx"><div><h3>¿La diferencia es real?</h3><p>Compara dos porcentajes de una encuesta, por ejemplo hombres y mujeres, o dos años, y mira si la diferencia supera el error de muestreo.</p></div><div>
+<div class="cam" id="fd">
+<label>Porcentaje del grupo A<input id="d-p1" type="number" min="0" max="100" step="0.1" value="42"></label><label>Personas encuestadas en A<input id="d-n1" type="number" min="2" value="600"></label>
+<label>Porcentaje del grupo B<input id="d-p2" type="number" min="0" max="100" step="0.1" value="36"></label><label>Personas encuestadas en B<input id="d-n2" type="number" min="2" value="550"></label>
+<label><span>Efecto de diseño<small>1 si es muestra aleatoria simple</small></span><input id="d-d" type="number" min="1" max="10" step="0.1" value="1.5"></label>
+</div><div class="res" id="d-o" aria-live="polite"></div></div></div>
+
+<div class="hx"><div><h3>Revisa tu factor de expansión</h3><p>Pega la columna del ponderador, un valor por renglón. Te digo cuánta precisión se pierde al ponderar y si hay algo raro, como un punto decimal perdido al importar.</p></div><div>
+<label for="w-t">Factores de expansión</label><textarea id="w-t" wrap="off" placeholder="1250.4&#10;980.2&#10;2310.75" spellcheck="false"></textarea><div class="res" id="w-o" aria-live="polite"></div></div></div>
+
+<div class="hx"><div><h3>Haz tu mapa por estado</h3><p>Pega desde Excel el nombre del estado y su valor. Descárgalo como imagen o en SVG, para editarlo después.</p>
+<label for="g-t" style="margin-top:18px">Estado y valor</label><textarea id="g-t" wrap="off" spellcheck="false"></textarea>
+<div class="cam" style="margin-top:14px"><label>Título<input id="g-h" type="text" maxlength="70"></label><label>Fuente<input id="g-f" type="text" maxlength="90"></label>
+<label>Cómo agrupar<select id="g-m"><option value="j">Cortes naturales (Jenks)</option><option value="q">Cuantiles</option><option value="i">Intervalos iguales</option></select></label><label>Grupos<select id="g-k"><option>3</option><option selected>4</option><option>5</option></select></label>
+<label>Color<select id="g-c"><option value="a">Azul</option><option value="r">Rojo</option><option value="v">Verde</option></select></label></div></div>
+<div><div id="mlien"></div><p id="g-o" aria-live="polite" style="margin-top:10px"></p><button type="button" class="bt" id="g-png">Descargar imagen</button><button type="button" class="bt" id="g-svg">Descargar SVG</button></div></div>
+
+<div class="hago gap" style="padding-inline:clamp(20px,4vw,48px)"><h2 class="h">¿Tu caso es más complicado?</h2><p style="margin-top:12px">Estas calculadoras sirven para un primer número. Si tu encuesta tiene estratos y conglomerados, si hay que recalibrar el ponderador o quieres un tablero con tus propios datos, lo hacemos bien.</p><p id="hc"></p></div>
+</div></section>
 
 <section data-v="paquetes" hidden><div class="w pg"><h2>Paquetes de R</h2><p style="margin-top:10px">Los estoy preparando para que otras personas puedan usar datos públicos sin empezar de cero. Todavía no se pueden instalar.</p><div id="pk"></div></div></section>
 
@@ -250,7 +290,7 @@ const ST=[["Aguascalientes",0,"M479.7 413.3L478.1 415.6L472.8 418.9L471.7 422.5L
 const $=i=>document.getElementById(i),put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 const ext=u=>u.startsWith('#')?`href="${u}"`:`href="${u}" rel="noopener"`;
 put('rec',REC,x=>`<li><h3><a ${ext(x[2])}>${x[0]}</a></h3><p class="n">${x[1]}</p></li>`);$('herr').textContent=HERR;put('perf',Object.entries(CONTACTO).filter(c=>c[1]&&c[0]!=='Correo'),c=>`<li><a ${ext(c[1])}>${c[0]}</a></li>`);
-const ico=k=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[k]}</svg>`;put('hago',HAGO,x=>`<li>${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><p class="n"><a ${ext(x[4])}>${x[3]}</a></p></li>`);put('serv',SERV,x=>`<li>${x}</li>`);if(CONTACTO.Correo)$('jc').innerHTML=`<a href="${CONTACTO.Correo}">Cuéntame tu proyecto</a>`;
+const ico=k=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[k]}</svg>`;put('hago',HAGO,x=>`<li>${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><p class="n"><a ${ext(x[4])}>${x[3]}</a></p></li>`);put('serv',SERV,x=>`<li>${x}</li>`);if(CONTACTO.Correo)$('jc').innerHTML=`<a href="${CONTACTO.Correo}">Cuéntame tu proyecto</a><br><a href="#herramientas" class="lib">O prueba mis herramientas gratuitas</a>`;
 put('lin',LIN,l=>`<a href="#investigacion" style="--c:var(--${l[0]})">${ico(l[0])}<h2>${l[1]}</h2><p>${l[2]}</p></a>`);
 const TODO=[...COLS.map(c=>[c[0],c[1],c[2],c[3],c[5]]),...FOROS.map(f=>[f[0],'Video: '+f[1],f[2],f[3],f[5]]),...NEWS.map(n=>[n[1],n[2],n[3],n[4],n[6]])];
 const notas=k=>{const a=k?TODO.filter(t=>(t[4]||'').split(' ').includes(k)):[];return a.length?`<details><summary>En medios: ${a.length} ${a.length>1?'publicaciones':'publicación'}</summary><ul>${a.map(t=>`<li><a ${ext(t[3])}>${t[1]}</a><span class="n">${t[2]}, ${t[0]}</span></li>`).join('')}</ul></details>`:''};
@@ -300,6 +340,56 @@ $('pausa').addEventListener('click',()=>{off=!off;lab()});
 for(const [a,b] of [['pointerenter',1],['pointerleave',0],['focusin',1],['focusout',0],['touchstart',1]])cin.addEventListener(a,()=>{hold=!!b;pos=cin.scrollLeft},{passive:true});
 cin.addEventListener('touchend',()=>setTimeout(()=>{hold=false;pos=cin.scrollLeft},2500),{passive:true});
 const paso=t=>{const dt=Math.min(t-t0,50);t0=t;if(!off&&!hold){const m=cin.children[mix.length].offsetLeft-cin.children[0].offsetLeft;pos+=dt*.035;if(pos>=m)pos-=m;cin.scrollLeft=pos}requestAnimationFrame(paso)};requestAnimationFrame(paso);
+/* herramientas */
+{
+const v=i=>{const e=$(i),x=parseFloat(e.value);return e.value.trim()===''||!isFinite(x)?null:x},mil=x=>Math.round(x).toLocaleString('es-MX'),d1=x=>(Math.round(x*10+1e-9)/10).toLocaleString('es-MX',{minimumFractionDigits:1}),limp=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const error=(o,t)=>{$(o).innerHTML=`<p class="avi" style="margin:0">${t}</p>`};
+const muestra=()=>{
+ const e=v('m-e'),z=+$('m-z').value,p=v('m-p'),N=v('m-n'),d=v('m-d'),t=v('m-r'),g=v('m-g');
+ if(!(e>0&&e<=50&&p>0&&p<100&&d>=1&&t>0&&t<=100&&g>=1&&Number.isInteger(g)&&(N===null||N>=g)))return error('m-o','Revisa los datos: falta uno o está fuera de rango.');
+ const P=p/100,E=e/100,n0=d*z*z*P*(1-P)/(E*E),Ng=N===null?null:N/g,n=Math.ceil((Ng?n0/(1+n0/Ng):n0)-1e-9),tot=N===null?n*g:Math.min(n*g,N),c=Math.ceil(tot/(t/100)-1e-9),conf=$('m-z').selectedOptions[0].text;
+ $('m-o').innerHTML=`<b class="g">${mil(tot)} entrevistas completas</b>${g>1?`<p>${mil(n)} en cada uno de los ${g} grupos.</p>`:''}<p>${N!==null&&c>N?`Con esa tasa de respuesta no te alcanza la población: tendrías que buscar a ${mil(c)} personas y sólo hay ${mil(N)}. Conviene un censo o aceptar más margen de error.`:`Con una tasa de respuesta de ${t}%, tendrías que buscar a ${mil(c)} personas.`}</p><p class="n">Para tu metodología: muestra de ${mil(tot)} casos, con ${conf} de confianza y margen de error de ±${e} puntos porcentuales${g>1?' en cada grupo':''}, proporción esperada de ${p}% y efecto de diseño de ${d}.</p><p class="n">Vale sólo si eliges a las personas al azar. Con un formulario abierto en redes, ningún tamaño la vuelve representativa.${g>1&&N!==null?' Supone grupos del mismo tamaño.':''}</p>`};
+const dif=()=>{
+ const a=v('d-p1'),b=v('d-p2'),n=v('d-n1'),m=v('d-n2'),d=v('d-d');
+ if([a,b,n,m,d].includes(null)||a<0||a>100||b<0||b>100||n<2||m<2||d<1)return error('d-o','Revisa los datos: falta uno o está fuera de rango.');
+ const z=1.959964,W=(p,k)=>{const q=k/d,c=(p+z*z/(2*q))/(1+z*z/q),h=z*Math.sqrt(p*(1-p)/q+z*z/(4*q*q))/(1+z*z/q);return[Math.max(0,c-h),Math.min(1,c+h)]};
+ const A=a/100,B=b/100,[l1,u1]=W(A,n),[l2,u2]=W(B,m),D=A-B,lo=D-Math.hypot(A-l1,u2-B),hi=D+Math.hypot(u1-A,B-l2),si=lo>0||hi<0;
+ $('d-o').innerHTML=`<b class="g">${si?'Sí, supera el error de muestreo':'No se puede afirmar'}</b><p>${a===b?'Los dos porcentajes son iguales.':`La diferencia es de ${d1(Math.abs(D)*100)} puntos a favor de ${D>0?'A':'B'}.`} Con 95% de confianza, A menos B está entre ${d1(lo*100)} y ${d1(hi*100)} puntos${si?', y ese rango no incluye el cero':', y ese rango incluye el cero'}.</p><ul><li><span>Intervalo de A</span><span>${d1(l1*100)}% a ${d1(u1*100)}%</span></li><li><span>Intervalo de B</span><span>${d1(l2*100)}% a ${d1(u2*100)}%</span></li></ul><p class="n">Método de Newcombe con intervalos de Wilson y muestra efectiva. Supone que los grupos son independientes. Que haya diferencia no explica por qué la hay.</p>`};
+const num=t=>{t=t.trim().replace(/^["']|["']$/g,'').replace(/[\s$]/g,'');if(!t)return null;
+ if(t.includes(',')&&t.includes('.'))t=t.lastIndexOf(',')>t.lastIndexOf('.')?t.replace(/\./g,'').replace(',','.'):t.replace(/,/g,'');else if(/^-?\d{1,3}(,\d{3})+$/.test(t))t=t.replace(/,/g,'');else t=t.replace(',','.');
+ return /^-?\d*\.?\d+(e[+-]?\d+)?$/i.test(t)?+t:NaN};
+const pond=()=>{
+ const R=$('w-t').value.split(/[\n\t;]+/).map(num).filter(x=>x!==null);if(R.length&&isNaN(R[0]))R.shift();const mal=R.filter(x=>isNaN(x)).length,w=R.filter(x=>x>0),no=R.filter(x=>x<=0).length;
+ if(w.length<2){$('w-o').innerHTML='<p style="margin:0">Pega al menos dos valores para ver el resultado.</p>';return}
+ const n=w.length;let S=0,Q=0;for(const x of w){S+=x;Q+=x*x}const D=n*Q/(S*S),o=w.slice().sort((a,b)=>a-b),med=n%2?o[(n-1)/2]:(o[n/2-1]+o[n/2])/2,mx=o[n-1],mn=o[0],A=[];
+ if(S>1.4e8)A.push('La suma pasa de 140 millones, más que la población de México. Si tu encuesta es nacional, quizá se perdió el punto decimal al importar, o sumaste varios años sin dividir el factor.');
+ if(mx/mn>1000)A.push(`El factor más grande es ${mil(mx/mn)} veces el más chico. Si no hay sobremuestras que lo expliquen, revisa si algunos valores perdieron decimales.`);else if(mx>10*med)A.push('Hay factores más de 10 veces mayores que la mediana. Unos cuantos casos podrían mover tus resultados.');
+ if(D>2)A.push('Ponderar te cuesta más de la mitad de la precisión. Vale la pena revisar si conviene recortar o recalibrar.');
+ if(no)A.push(no===1?'Un valor es cero o negativo y no se usó.':`${mil(no)} valores son cero o negativos y no se usaron.`);if(mal)A.push(mal===1?'Un renglón no es un número y no se usó.':`${mil(mal)} renglones no son números y no se usaron.`);
+ const f=x=>x>=1000?mil(x):x.toLocaleString('es-MX',{maximumFractionDigits:3});
+ $('w-o').innerHTML=`<b class="g">${mil(n)} casos rinden como ${mil(n/D)}</b>${A.map(x=>`<p class="avi">${x}</p>`).join('')||'<p>No veo nada raro en los factores.</p>'}<ul><li><span>Población que representan (suma)</span><span>${f(S)}</span></li><li><span>Efecto de ponderar (Kish)</span><span>${D.toFixed(2)}</span></li><li><span>Mínimo, mediana y máximo</span><span>${f(mn)}, ${f(med)}, ${f(mx)}</span></li></ul><p class="n">La fórmula de Kish mide sólo lo que se pierde por tener factores desiguales. Para el efecto de diseño completo hacen falta los estratos y las UPM.</p>`};
+const CC={a:['#dbe7e9','#a0c2c8','#6ba0aa','#3a7480','#17454f'],r:['#f6dedb','#eeb0a8','#dd7570','#bd3a49','#7d1027'],v:['#e6ead6','#c2cba0','#94a265','#667540','#3b4a20']},tono=(c,k)=>k===3?[c[0],c[2],c[4]]:k===4?[c[0],c[1],c[3],c[4]]:c;
+const nrm=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim();
+const AL={'cdmx':'ciudad de mexico','distrito federal':'ciudad de mexico','df':'ciudad de mexico','edomex':'mexico','estado de mexico':'mexico','coahuila de zaragoza':'coahuila','michoacan de ocampo':'michoacan','veracruz de ignacio de la llave':'veracruz','queretaro de arteaga':'queretaro','bc':'baja california','bcs':'baja california sur','slp':'san luis potosi'},cl=t=>{t=nrm(t);return AL[t]||t};
+const IX=Object.fromEntries(ST.map((s,i)=>[cl(s[0]),i]));
+const jenks=(a,k)=>{const n=a.length,s=[0],q=[0];a.forEach((x,i)=>{s.push(s[i]+x);q.push(q[i]+x*x)});const c=(i,j)=>q[j]-q[i]-(s[j]-s[i])**2/(j-i);let F=a.map((_,j)=>c(0,j+1));const T=[];for(let g=1;g<k;g++){const G=[],t=[];for(let j=0;j<n;j++){let b=Infinity,h=0;for(let i=g;i<=j;i++){const x=F[i-1]+c(i,j+1);if(x<b){b=x;h=i}}G.push(b);t.push(h)}T.push(t);F=G}const L=[];let j=n-1;for(let g=k-2;g>=0;g--){const h=T[g][j];L.unshift(a[h-1]);j=h-1}return L};
+const mapa=()=>{
+ const val={},raro=[];$('g-t').value.split('\n').forEach((l,i)=>{if(!l.trim())return;const m=l.match(/^\s*"?([^\t;,"]*[^\t;,"\s\d])"?\s*[\t;, ]\s*(-?[\d.,]+)\s*%?\s*$/),x=m?num(m[2]):NaN,k=m?IX[cl(m[1])]:undefined;if(k===undefined||isNaN(x)){if(i||m)raro.push(l.trim())}else val[k]=x});
+ const a=Object.values(val).sort((x,y)=>x-y),un=[...new Set(a)];let k=Math.min(+$('g-k').value,un.length),C=[];
+ if(k>1){const m=$('g-m').value;C=m==='j'?jenks(a,k):m==='q'?[...Array(k-1)].map((_,i)=>a[Math.ceil(a.length*(i+1)/k)-1]):[...Array(k-1)].map((_,i)=>a[0]+(a[a.length-1]-a[0])*(i+1)/k);C=[...new Set(C)].filter(c=>c<a[a.length-1]);k=C.length+1}
+ const pal=k===1?[CC[$('g-c').value][3]]:k===2?[CC[$('g-c').value][1],CC[$('g-c').value][4]]:tono(CC[$('g-c').value],k),cla=x=>{let i=0;while(i<C.length&&x>C[i])i++;return i},f=x=>x.toLocaleString('es-MX',{maximumFractionDigits:2});
+ const G=pal.map((c,i)=>{const z=a.filter(x=>cla(x)===i);return[c,z.length?(z[0]===z[z.length-1]?f(z[0]):`${f(z[0])} a ${f(z[z.length-1])}`):null]}).filter(x=>x[1]);if(a.length<32)G.push(['#d9d6d2','Sin dato']);
+ const ti=limp($('g-h').value),fu=limp($('g-f').value);
+ $('mlien').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -70 1040 840" width="1040" height="840" font-family="Arial, sans-serif" role="img" aria-label="Mapa de México por estado"><rect x="-20" y="-70" width="1040" height="840" fill="#fff"/><text x="0" y="-26" font-size="30" font-weight="700" fill="#1d2629">${ti}</text><g stroke="#fff" stroke-width="1.1" stroke-linejoin="round">${ST.map((s,i)=>`<path fill="${i in val?pal[cla(val[i])]:'#d9d6d2'}" d="${s[2]}"><title>${s[0]}: ${i in val?f(val[i]):'sin dato'}</title></path>`).join('')}</g>${G.map((g,i)=>`<rect x="0" y="${690-(G.length-i)*32}" width="32" height="20" fill="${g[0]}"/><text x="42" y="${706-(G.length-i)*32}" font-size="20" fill="#1d2629">${g[1]}</text>`).join('')}<text x="0" y="728" font-size="17" fill="#5f5a55">${fu?'Fuente: '+fu:''}</text><text x="0" y="754" font-size="15" fill="#5f5a55">Hecho en miguelmarrios.github.io</text></svg>`;
+ $('g-o').textContent=raro.length?`No reconocí: ${raro.slice(0,4).join('; ')}${raro.length>4?` y ${raro.length-4} más`:''}.`:a.length<32?`Hay datos de ${a.length} de los 32 estados.`:'Los 32 estados tienen dato.'};
+const baja=(b,n)=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)},svg=()=>new Blob([new XMLSerializer().serializeToString($('mlien').firstChild)],{type:'image/svg+xml'});
+$('g-svg').addEventListener('click',()=>baja(svg(),'mapa.svg'));
+$('g-png').addEventListener('click',()=>{const i=new Image(),u=URL.createObjectURL(svg());i.onload=()=>{const c=document.createElement('canvas');c.width=2080;c.height=1680;c.getContext('2d').drawImage(i,0,0,2080,1680);URL.revokeObjectURL(u);c.toBlob(b=>baja(b,'mapa.png'))};i.src=u});
+$('g-h').value='Municipios por estado';$('g-f').value='INEGI, Censo 2020';
+$('g-t').value="Aguascalientes\t11\nBaja California\t6\nBaja California Sur\t5\nCampeche\t12\nCoahuila\t38\nColima\t10\nChiapas\t124\nChihuahua\t67\nCiudad de México\t16\nDurango\t39\nGuanajuato\t46\nGuerrero\t81\nHidalgo\t84\nJalisco\t125\nMéxico\t125\nMichoacán\t113\nMorelos\t36\nNayarit\t20\nNuevo León\t51\nOaxaca\t570\nPuebla\t217\nQuerétaro\t18\nQuintana Roo\t11\nSan Luis Potosí\t58\nSinaloa\t18\nSonora\t72\nTabasco\t17\nTamaulipas\t43\nTlaxcala\t60\nVeracruz\t212\nYucatán\t106\nZacatecas\t58";
+for(const i of ['m-e','m-z','m-p','m-n','m-d','m-r','m-g'])$(i).addEventListener('input',muestra);for(const i of ['d-p1','d-n1','d-p2','d-n2','d-d'])$(i).addEventListener('input',dif);$('w-t').addEventListener('input',pond);$('g-t').addEventListener('input',()=>{if($('g-h').value==='Municipios por estado')$('g-h').value='';if($('g-f').value==='INEGI, Censo 2020')$('g-f').value=''});for(const i of ['g-t','g-h','g-f','g-m','g-k','g-c'])$(i).addEventListener('input',mapa);
+muestra();dif();pond();mapa();if(CONTACTO.Correo)$('hc').innerHTML=`<a href="${CONTACTO.Correo}" style="font-weight:600">Escríbeme y cuéntame qué necesitas</a>`;
+}
 /* pestañas */
 const V=[...document.querySelectorAll('[data-v]')],N=[...document.querySelectorAll('nav a')];
 const ver=f=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';V.forEach(x=>x.hidden=x.dataset.v!==v);N.forEach(a=>{if(a.hash==='#'+v&&!a.classList.contains('me')){a.setAttribute('aria-current','page');a.parentNode.scrollLeft=a.offsetLeft-40}else a.removeAttribute('aria-current')});document.querySelector('nav').classList.toggle('ini',v==='inicio');if(f)scrollTo(0,0)};
