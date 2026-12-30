@@ -161,7 +161,11 @@ dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;pa
 <div class="hago gap" style="padding-inline:clamp(20px,4vw,48px)"><h2 class="h">¿Tu caso es más complicado?</h2><p style="margin-top:12px">Estas calculadoras sirven para un primer número. Si tu encuesta tiene estratos y conglomerados, si hay que recalibrar el ponderador o quieres un tablero con tus propios datos, lo hacemos bien.</p><p id="hc"></p></div>
 </div></section>
 
-<section data-v="paquetes" hidden><div class="w pg"><h2>Paquetes de R</h2><p style="margin-top:10px">Los estoy preparando para que otras personas puedan usar datos públicos sin empezar de cero. Todavía no se pueden instalar.</p><div id="pk"></div></div></section>
+<section data-v="paquetes" hidden><div class="w pg"><h2>Paquetes de R y Python</h2><p style="margin-top:10px">Datos públicos de México listos para usar. Son gratis, también en trabajo pagado. Si los usas, da el crédito al autor y a la institución que produjo los datos.</p><pre style="margin-top:12px;padding:12px;border:1px solid currentColor;overflow:auto;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace"># R
+pak::pak("MiguelMarRios/hwiseMX")
+
+# Python, todos
+pip install "paquetesMX[todo] @ git+https://github.com/MiguelMarRios/paquetesMX"</pre><div id="pk"></div></div></section>
 
 <section data-v="trayectoria" hidden><div class="w pg"><h2>Sobre mí</h2>
 <div class="two"><h3>Formación</h3><ul class="tr" id="edu"></ul></div><div class="two"><h3>Experiencia</h3><ul class="tr" id="exp"></ul></div>
@@ -302,10 +306,15 @@ const ZEN=[ // línea, título, publicado, contenido, programas, DOI, cita
  ['agua','The compounded burden: water governance, insecurity experiences, and coping inequality in Mexico City','18 nov 2026, versión 1','Script en R del artículo: descriptivos con diseño muestral, modelo de ecuaciones estructurales con mediación y clases latentes. Incluye los datos anonimizados de 400 casos.','R: lavaan, survey, poLCA y survival','10.5281/zenodo.24347118','Martínez-Martínez, O. A., & Martinez Rios, M. A. (2026). The compounded burden: water governance, insecurity experiences, and coping inequality in Mexico City (Model) (Version 1). Zenodo. https://doi.org/10.5281/zenodo.24347118'],
  ['agua','From Coping to Normalization: Territorial Heterogeneity in Precarious Household Water Storage in Mexico','20 oct 2026, versión 1','Script en R del artículo: invarianza y SEM multigrupo en zonas metropolitanas, urbanas y rurales, y GeoSEM por municipio. Los microdatos de la ENSANUT 2023 y 2024 se piden en el sitio del INSP.','R: lavaan, survey y sf','10.5281/zenodo.23510299','Martinez Rios, M. A., & Martínez-Martínez, O. A. (2026). From Coping to Normalization: Territorial Heterogeneity in Precarious Household Water Storage in Mexico. Zenodo. https://doi.org/10.5281/zenodo.23510299']
 ];
-const PK=[ // línea, nombre, qué hará, datos
- ['agua','aguamx','Calcula la escala de inseguridad hídrica HWISE con el diseño muestral de cada encuesta y genera tablas y mapas.','ENSANUT y ENIGH'],
- ['ciudad','cuentapublica','Descarga, limpia y homologa la Cuenta Pública entre años, para comparar lo aprobado con lo ejercido en pesos constantes.','Cuenta Pública, Hacienda'],
- ['territorio','barriomx','Reúne indicadores de vivienda, servicios e ingresos por municipio y los lleva a un mapa.','Censo, Intercensal y Marco Geoestadístico, INEGI']
+const PK=[ // línea, nombre, qué hace, datos
+ ['territorio','territorioMX','Corrige nombres mal escritos y claves de estados y municipios.','Catálogo del INEGI'],
+ ['ciudad','contextoMX','Censo, entorno urbano, traslados y mapas por municipio, AGEB y manzana.','Censo 2020, Intercensal 2025 y DENUE'],
+ ['agua','hwiseMX','Calcula las escalas HWISE de inseguridad hídrica con el diseño muestral de cada encuesta.','ENSANUT y otras encuestas'],
+ ['territorio','encuestasMX','Descarga encuestas del INEGI, pone las respuestas y estima con su error.','20 encuestas del INEGI'],
+ ['agua','ensanutMX','Descarga la encuesta nacional de salud con nombres claros.','ENSANUT 2020 a 2025'],
+ ['ciudad','graficasMX','Arma la gráfica con el ratón y quédate con el código de ggplot2.','Tus propias tablas'],
+ ['territorio','eleccionesMX','Resultados electorales por municipio, con participación, márgenes y mapas.','INE, 1991 a 2024'],
+ ['ciudad','cuentapublicaMX','Lo que observó la Auditoría, en qué gastan estados y municipios, y el presupuesto federal.','ASF, INEGI y Presupuesto de Egresos, hasta 2027']
 ];
 const EXP=[['2024 a la fecha','Analista de investigación','EQUIDE, Universidad Iberoamericana'],['2023 a la fecha','Profesor de asignatura','Universidad Iberoamericana. Métodos Cuantitativos para el Análisis de Datos, Taller de Análisis Social y México y la Agenda Mundial'],['2022 a 2023','Coordinador nacional de alianzas estratégicas','CADENA A.C. Ayuda humanitaria y respuesta a desastres'],['2019 a 2022','Jefe de Difusión y Educación Continua','Instituto de Investigaciones Bibliotecológicas y de la Información, UNAM'],['2017 a 2018','Asistente de investigación','INFOTEC']];
 const EDU=[['2023 a la fecha','Doctorado en Ciencias Sociales y Políticas, candidato','Universidad Iberoamericana, con beca de excelencia académica'],['En curso','Maestría en análisis y visualización de datos','Universitat Oberta de Catalunya'],['2020 a 2022','Maestría en Estudios Regionales','Instituto Mora'],['2018 a 2019','Especialización en Negociación y Gestión de Conflictos Políticos y Sociales','UNAM'],['2012 a 2017','Licenciatura en Ciencias Políticas y Administración Pública','UNAM']];
@@ -328,7 +337,7 @@ const press=(b,g)=>g.forEach(x=>x.setAttribute('aria-pressed',x===b));
 const grp=(id,a,f,s)=>{put(id,a,(x,i)=>`<button type="button" id="${id}-${i}" aria-pressed="${i===s}">${x}</button>`);const g=[...$(id).children];g.forEach((b,i)=>b.addEventListener('click',()=>{press(b,g);f(i)}))};
 const news=i=>put('news',NEWS.filter(n=>n[0].includes(['','agua','ruido'][i])),n=>row(n.slice(1)));
 grp('fil',['Todas','Agua','Ruido'],news,0);news(0);
-put('pk',PK,p=>`<div class="gr" style="--c:var(--${p[0]})"><h2>${p[1]}</h2><div><p>${p[2]}</p><p class="n" style="margin-top:6px">Datos: ${p[3]}</p></div></div>`);
+put('pk',PK,p=>`<div class="gr" style="--c:var(--${p[0]})"><h2><img src="../img/logo-${p[1]}.png" alt="" width="92" height="106" loading="lazy" style="display:block;margin-bottom:10px">${p[1]}</h2><div><p>${p[2]}</p><p class="n" style="margin-top:6px">Datos: ${p[3]}</p><p style="margin-top:6px"><a href="https://github.com/MiguelMarRios/${p[1]}" rel="noopener">Código y guía</a></p></div></div>`);
 put('zen',ZEN,(z,i)=>`<div class="gr" style="--c:var(--${z[0]})"><p class="n">${z[2]}</p><div><h3><a href="https://doi.org/${z[5]}" rel="noopener">${z[1]}</a></h3><p style="margin-top:8px">${z[3]}</p><dl class="zl"><div><dt>Programas</dt><dd>${z[4]}</dd></div><div><dt>DOI</dt><dd>${z[5]}</dd></div></dl><p class="cita" id="cita-${i}">${z[6].replaceAll('& ','&amp; ')}</p><button type="button" class="cp" data-i="${i}">Copiar cita</button></div></div>`);
 document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(ZEN[b.dataset.i][6]);b.textContent='Cita copiada'}catch{const g=getSelection();g.selectAllChildren($('cita-'+b.dataset.i));b.textContent='Cita seleccionada'}setTimeout(()=>b.textContent='Copiar cita',2500)}));
 const tr=e=>`<li><span class="n">${e[0]}</span><div><h3>${e[1]}</h3><p class="n">${e[2]}</p></div></li>`;
