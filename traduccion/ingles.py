@@ -89,7 +89,6 @@ TEXTOS = {
 'aria-label="Tema"':'aria-label="Topic"',
 "['Todas','Agua','Ruido']":"['All','Water','Noise']",
 "'Foro sobre ruido, IIBI-UNAM'":"'Noise forum, IIBI-UNAM'",
-"(video de mi ponencia)":"(video of my talk)",
 "Gaceta UNAM (copia en PDF)":"Gaceta UNAM (PDF copy)",
 'aria-label="En medios"':'aria-label="In the media"','<h2>En medios</h2>':'<h2>In the media</h2>',
 'aria-pressed="false">Pausar<':'aria-pressed="false">Pause<','aria-label="Columnas y notas"':'aria-label="Op-eds and news coverage"',
